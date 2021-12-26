@@ -6,7 +6,7 @@ Window container model:
    ...
   </div>
   <div class="WorkArea">
-   <div id="PPage" class="Page"></div>
+   <div class="Page"></div>
   </div>
  </div>
 </div>
