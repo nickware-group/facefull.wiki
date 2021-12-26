@@ -1,6 +1,7 @@
 Welcome to the facefull wiki!
 
 ### Available UI controls
+- Window
 - WindowControl
 - HeaderButton
 - Page
