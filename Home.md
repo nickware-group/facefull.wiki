@@ -1,1 +1,33 @@
 Welcome to the facefull wiki!
+
+### Available UI controls
+- WindowControl
+- HeaderButton
+- Page
+- Subpage
+- Box
+- Mainmenu
+- Tablist
+- Scrollbox
+- Button
+- Checkbox
+- Combobox
+- Alert
+- Progressbar
+- Label
+- Link
+- Toggle
+- Categorylist
+- Popup Menu
+- List
+- Edit
+- Text
+- Grid
+- Tooltip
+- Pulse chart
+- DropArea
+- Tabs
+- Circlebar
+- Counter
+- HotkeyHolder
+- ItemPicker
