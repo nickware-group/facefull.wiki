@@ -1,7 +1,7 @@
 Welcome to the facefull wiki!
 
 ### Available UI controls
-- Window
+- [Window](https://github.com/nickware44/facefull/wiki/Window)
 - WindowControl
 - HeaderButton
 - Page
