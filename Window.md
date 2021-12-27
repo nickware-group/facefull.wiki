@@ -1,4 +1,5 @@
-Window container model:
+Main Window container HTML model:
+
 ```html
 <div class="Window">
     <div class="GlobalArea">
