@@ -16,6 +16,7 @@ window.addEventListener('load', function() {
 });
 ```
 
+In native mode you can use built-in event system to communicate with your native desktop application backend.
 [Learn more about Facefull bridge interface](https://github.com/nickware44/facefull/wiki/Facefull-bridge-interface)
 
 ### Available UI controls
