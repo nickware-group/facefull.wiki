@@ -1,4 +1,4 @@
-Box container HTML model:
+The Box container HTML model:
 ```html
 <div class="Box">
     <div class="BoxTitle">Box</div>
