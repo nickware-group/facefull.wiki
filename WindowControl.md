@@ -2,7 +2,7 @@ Use the WindowControl to create window control buttons (minimize, maximize, clos
 Use the WindowMover to implement window moving function.
 "Mouse down" action on the WindowMover sends the doWindowMove event to the bridge.
 
-The WindowControl control HTML model:
+The WindowControl HTML model:
 ```html
 <div class="Window">
     <div class="WindowHeader">
