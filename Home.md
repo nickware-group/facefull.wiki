@@ -1,4 +1,20 @@
-Welcome to the facefull wiki!
+## Welcome to the Facefull wiki!
+### Get started
+#### Including files
+```html
+<script type="text/javascript" src="facefull/facefull.min.js" charset="utf-8"></script>
+<link rel="stylesheet" href="facefull/facefull.min.css">
+```
+
+#### Initialization with JavaScript
+```js
+facefullCreate();
+// or facefullCreate(true) to init in native mode
+
+window.addEventListener('load', function() {
+    facefull.doInit();
+});
+```
 
 ### Available UI controls
 - [Window](https://github.com/nickware44/facefull/wiki/Window)
@@ -9,6 +25,7 @@ Welcome to the facefull wiki!
 - [Box](https://github.com/nickware44/facefull/wiki/Box)
 - [Mainmenu](https://github.com/nickware44/facefull/wiki/Mainmenu)
 - [Tablist](https://github.com/nickware44/facefull/wiki/Tablist)
+- [Categorylist](https://github.com/nickware44/facefull/wiki/Categorylist)
 - [Scrollbox](https://github.com/nickware44/facefull/wiki/Scrollbox)
 - [Button](https://github.com/nickware44/facefull/wiki/Button)
 - [Checkbox](https://github.com/nickware44/facefull/wiki/Checkbox)
@@ -19,7 +36,7 @@ Welcome to the facefull wiki!
 - [Link](https://github.com/nickware44/facefull/wiki/Link)
 - [Toggle](https://github.com/nickware44/facefull/wiki/Toggle)
 - [Categorylist](https://github.com/nickware44/facefull/wiki/Categorylist)
-- [Popup Menu](https://github.com/nickware44/facefull/wiki/PopupMenu)
+- [PopupMenu](https://github.com/nickware44/facefull/wiki/PopupMenu)
 - [List](https://github.com/nickware44/facefull/wiki/List)
 - [Edit](https://github.com/nickware44/facefull/wiki/Edit)
 - [Text](https://github.com/nickware44/facefull/wiki/Text)
