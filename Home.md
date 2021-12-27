@@ -16,6 +16,8 @@ window.addEventListener('load', function() {
 });
 ```
 
+[Learn more about Facefull bridge interface](https://github.com/nickware44/facefull/wiki/Facefull-bridge-interface)
+
 ### Available UI controls
 - [Window](https://github.com/nickware44/facefull/wiki/Window)
 - [WindowControl](https://github.com/nickware44/facefull/wiki/WindowControl)
