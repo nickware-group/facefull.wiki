@@ -15,8 +15,9 @@ window.addEventListener('load', function() {
     facefull.doInit();
 });
 ```
-
-In native mode you can use built-in event system to communicate with your native desktop application backend.
+#### Native mode
+Native mode allows you to use Facefull to create a user interface for native desktop applications using the `webview` component.
+In native mode you can use built-in event system to communicate with your native desktop application backend. All you need to do is implement a `bridge` - the communication system between your application backend and the user interface.
 
 [Learn more about Facefull bridge interface](https://github.com/nickware44/facefull/wiki/Facefull-bridge-interface)
 
