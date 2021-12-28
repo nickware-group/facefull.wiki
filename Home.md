@@ -40,7 +40,6 @@ In native mode you can use built-in event system to communicate with your native
 - [Label](https://github.com/nickware44/facefull/wiki/Label)
 - [Link](https://github.com/nickware44/facefull/wiki/Link)
 - [Toggle](https://github.com/nickware44/facefull/wiki/Toggle)
-- [Categorylist](https://github.com/nickware44/facefull/wiki/Categorylist)
 - [PopupMenu](https://github.com/nickware44/facefull/wiki/PopupMenu)
 - [List](https://github.com/nickware44/facefull/wiki/List)
 - [Edit](https://github.com/nickware44/facefull/wiki/Edit)
@@ -54,4 +53,3 @@ In native mode you can use built-in event system to communicate with your native
 - [Counter](https://github.com/nickware44/facefull/wiki/Counter)
 - [HotkeyHolder](https://github.com/nickware44/facefull/wiki/HotkeyHolder)
 - [ItemPicker](https://github.com/nickware44/facefull/wiki/ItemPicker)
-
