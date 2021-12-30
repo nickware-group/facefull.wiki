@@ -1,4 +1,4 @@
-Facefull `bridge` is a communication system which connects application backend (C++/Java/etc...) and HTML5 user interface (runs over `webview` component).
+Facefull `bridge` is a communication system which connects application native backend (C++/Java/etc...) and HTML5 user interface (runs through `webview` component).
 
 ## Event message structure
 Event coming from a `webview` component is a string that contain `eventname` and `data` fields in format: `eventname|data`. Facefull uses `document.title` to send events to the application backend. So you need to capture the `webview` title change in your native code.
