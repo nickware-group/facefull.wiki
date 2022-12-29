@@ -22,7 +22,7 @@ To initialize UI components, you need to set `data-*name` HTML tag value for eac
 #### Interacting with UI components in JS
 To access a UI components from JS you need to use the appropriate collection from the `facefull` class. (`facefull.Subpages[id]`, for example). `id` must be equal to `data-*name` (`data-subpagename`, for example) HTML tag value of relevant element.
 
-[Show all members of Facefull](https://nickware.group/products/ff/docs/Facefull.html)
+[Show all members of Facefull](https://nickware.group/repository/products/ff/docs/Facefull.html)
 
 #### Native mode
 Native mode allows you to use Facefull to create a user interface for native desktop applications using the `webview` component.
